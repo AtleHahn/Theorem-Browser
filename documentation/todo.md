@@ -1,8 +1,20 @@
-# Current limitations and to-do list
+# Status, limitations, and to-do list
+
+## Status
+
+The database is a work in progress and should currently be considered a proof of concept.
+
+We plan to regularly rerun the automated assessments as new large language models (LLMs) become available, allowing the project to benefit from improvements in these models.
+
+We plan to add the source files, JSON files, and instructions for rerunning the **Level** and **Importance** assessments to the new repository soon, so that you can use your preferred agent and your own version of the criteria.
+
+The database originally included only theorems with proofs. It later proved useful to include results without proofs as a temporary measure.
 
 ## Current limitations
 
 - The dependency fields at the end of each proof do not yet link to any internal or external files or resources.
+  In many cases, we therefore recommend following the link to the original Wikipedia article
+  to see the proof in context.
 - Theorem extractions may contain errors, and some proofs may have been overlooked during the extraction phase.
   We plan to rerun proof extraction regularly as new large language models (LLMs) become available
   to address these issues.
