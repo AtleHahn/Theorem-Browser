@@ -62,4 +62,4 @@ This search excludes statements classified under algebraic topology and requires
 4. In **Settings**, change **Minimum philosophical significance for Noteworthiness** to **Major or medium**, then choose **Save settings**. This roughly triples the number of matching results.
 5. In **Settings**, set **Search item in Mathematical Fields** to **does not appear in statement nor in any proof**, then choose **Save settings**.
 6. Under **Mathematical Fields**, select **Mathematical Logic**.
-7. Browse the matching results to explore philosophically significant results that involve no concepts from mathematical logic in their statements or recorded proofs.
+7. Browse the matching results to explore philosophically significant results whose statements and recorded proofs do not explicitly involve specialized concepts from mathematical logic.
